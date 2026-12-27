@@ -1,0 +1,15 @@
+{
+  "name": "com.unitycoder.simplescreentransition",
+  "version": "0.1.0",
+  "displayName": "Simple Screen Transition",
+  "description": "GPU screen transitions, editable preview, camera and RenderTexture workflows for Unity URP Render Graph.",
+  "unity": "6000.7",
+  "author": { "name": "UnityCoder" },
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.0.0"
+  },
+  "keywords": ["transition", "urp", "rendergraph", "wipe", "screen", "retro"],
+  "samples": [
+    { "displayName": "Basic Transition API", "description": "Example covering and revealing a camera or crossfading from a captured frame.", "path": "Samples~/Basic" }
+  ]
+}

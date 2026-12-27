@@ -1,0 +1,6 @@
+{
+  "name": "UnityCoder.SimpleScreenTransition",
+  "rootNamespace": "UnityCoder.SimpleScreenTransition",
+  "references": ["Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime"],
+  "autoReferenced": true
+}

@@ -1,0 +1,7 @@
+{
+  "name": "UnityCoder.SimpleScreenTransition.Editor",
+  "rootNamespace": "UnityCoder.SimpleScreenTransition.Editor",
+  "references": ["UnityCoder.SimpleScreenTransition", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
